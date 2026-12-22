@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF0FF"/>
+      <stop offset="1" stop-color="#F7F9FD"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="210" y1="350" x2="500" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4169E1"/>
+      <stop offset="1" stop-color="#243B75"/>
+    </linearGradient>
+    <linearGradient id="heroNight" x1="700" y1="340" x2="990" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334C91"/>
+      <stop offset="1" stop-color="#182440"/>
+    </linearGradient>
+    <filter id="shadow" x="65" y="30" width="520" height="720" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0.16 0 0 0 0 0.28 0 0 0 0.13 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <filter id="shadow2" x="615" y="30" width="520" height="720" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0.16 0 0 0 0 0.28 0 0 0 0.13 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="780" rx="36" fill="url(#bg)"/>
+  <circle cx="1100" cy="95" r="145" fill="#DCE6FF" opacity=".55"/>
+  <circle cx="91" cy="690" r="120" fill="#DCE6FF" opacity=".5"/>
+
+  <!-- Search and favorites screen -->
+  <g filter="url(#shadow)">
+    <rect x="113" y="50" width="424" height="670" rx="42" fill="#F6F8FC" stroke="#DDE5F1" stroke-width="2"/>
+    <rect x="255" y="62" width="140" height="22" rx="11" fill="#14213D"/>
+    <text x="145" y="118" fill="#4169E1" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">OPEN-METEO · CUACA LOKAL</text>
+    <text x="145" y="162" fill="#14213D" font-family="Arial,sans-serif" font-size="27" font-weight="700">Bagaimana cuaca</text>
+    <text x="145" y="194" fill="#14213D" font-family="Arial,sans-serif" font-size="27" font-weight="700">di kotamu?</text>
+    <rect x="145" y="214" width="250" height="48" rx="15" fill="#FFFFFF" stroke="#E1E7F0"/>
+    <text x="161" y="244" fill="#8A96A8" font-family="Arial,sans-serif" font-size="14">Cari nama kota…</text>
+    <rect x="404" y="214" width="94" height="48" rx="15" fill="#4169E1"/>
+    <text x="431" y="244" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="14" font-weight="700">Cari</text>
+    <text x="145" y="301" fill="#14213D" font-family="Arial,sans-serif" font-size="18" font-weight="700">Kota favorit</text>
+    <rect x="260" y="282" width="29" height="23" rx="9" fill="#E8EEFF"/>
+    <text x="269" y="298" fill="#4169E1" font-family="Arial,sans-serif" font-size="12" font-weight="700">2</text>
+    <rect x="145" y="318" width="353" height="76" rx="17" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <rect x="158" y="334" width="43" height="43" rx="14" fill="#EEF2FF"/>
+    <text x="168" y="365" fill="#4169E1" font-family="Arial,sans-serif" font-size="24">⌖</text>
+    <text x="214" y="348" fill="#14213D" font-family="Arial,sans-serif" font-size="15" font-weight="700">Jakarta</text>
+    <text x="214" y="369" fill="#778398" font-family="Arial,sans-serif" font-size="12">DKI Jakarta, Indonesia</text>
+    <text x="461" y="362" fill="#C44747" font-family="Arial,sans-serif" font-size="22">×</text>
+    <rect x="145" y="403" width="353" height="76" rx="17" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <rect x="158" y="419" width="43" height="43" rx="14" fill="#EEF2FF"/>
+    <text x="168" y="450" fill="#4169E1" font-family="Arial,sans-serif" font-size="24">⌖</text>
+    <text x="214" y="433" fill="#14213D" font-family="Arial,sans-serif" font-size="15" font-weight="700">Bandung</text>
+    <text x="214" y="454" fill="#778398" font-family="Arial,sans-serif" font-size="12">Jawa Barat, Indonesia</text>
+    <text x="461" y="447" fill="#C44747" font-family="Arial,sans-serif" font-size="22">×</text>
+    <text x="145" y="526" fill="#778398" font-family="Arial,sans-serif" font-size="13" font-weight="700">TERAKHIR DILIHAT</text>
+    <rect x="145" y="540" width="118" height="37" rx="13" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="159" y="564" fill="#4169E1" font-family="Arial,sans-serif" font-size="13">◷</text>
+    <text x="180" y="564" fill="#44516A" font-family="Arial,sans-serif" font-size="12" font-weight="600">Yogyakarta</text>
+    <text x="145" y="619" fill="#14213D" font-family="Arial,sans-serif" font-size="17" font-weight="700">Temukan kota</text>
+    <circle cx="324" cy="674" r="4" fill="#AAB5C5"/>
+  </g>
+
+  <!-- Weather details screen -->
+  <g filter="url(#shadow2)">
+    <rect x="663" y="50" width="424" height="670" rx="42" fill="#F6F8FC" stroke="#DDE5F1" stroke-width="2"/>
+    <rect x="805" y="62" width="140" height="22" rx="11" fill="#14213D"/>
+    <text x="692" y="116" fill="#14213D" font-family="Arial,sans-serif" font-size="16" font-weight="700">‹   Jakarta</text>
+    <rect x="687" y="137" width="376" height="238" rx="26" fill="url(#hero)"/>
+    <text x="711" y="173" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">Jakarta, DKI Jakarta</text>
+    <text x="711" y="196" fill="#C4D0F4" font-family="Arial,sans-serif" font-size="12">Indonesia</text>
+    <text x="1012" y="187" fill="#FFD36A" font-family="Arial,sans-serif" font-size="31">☀</text>
+    <text x="711" y="231" fill="#E2E9FF" font-family="Arial,sans-serif" font-size="14">Cerah</text>
+    <text x="711" y="294" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="58" font-weight="700">31°C</text>
+    <rect x="952" y="256" width="87" height="39" rx="13" fill="#FFFFFF" fill-opacity=".15"/>
+    <rect x="956" y="260" width="39" height="31" rx="10" fill="#FFFFFF"/>
+    <text x="965" y="281" fill="#243B75" font-family="Arial,sans-serif" font-size="12" font-weight="700">°C</text>
+    <text x="1004" y="281" fill="#D8E0FA" font-family="Arial,sans-serif" font-size="12" font-weight="700">°F</text>
+    <text x="711" y="322" fill="#C4D0F4" font-family="Arial,sans-serif" font-size="12">Terasa seperti 34°C</text>
+    <rect x="711" y="338" width="110" height="25" rx="10" fill="#FFFFFF" fill-opacity=".15" stroke="#FFFFFF" stroke-opacity=".35"/>
+    <text x="726" y="355" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="11" font-weight="700">♡  Simpan</text>
+    <rect x="829" y="338" width="110" height="25" rx="10" fill="#FFFFFF" fill-opacity=".15"/>
+    <text x="844" y="355" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="11" font-weight="700">↗  Bagikan</text>
+    <rect x="687" y="391" width="181" height="65" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="702" y="417" fill="#4169E1" font-family="Arial,sans-serif" font-size="17">💧</text>
+    <text x="729" y="413" fill="#8A96A8" font-family="Arial,sans-serif" font-size="10">KELEMBAPAN</text>
+    <text x="729" y="437" fill="#14213D" font-family="Arial,sans-serif" font-size="15" font-weight="700">72%</text>
+    <rect x="878" y="391" width="185" height="65" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="893" y="417" fill="#4169E1" font-family="Arial,sans-serif" font-size="17">〰</text>
+    <text x="920" y="413" fill="#8A96A8" font-family="Arial,sans-serif" font-size="10">KECEPATAN ANGIN</text>
+    <text x="920" y="437" fill="#14213D" font-family="Arial,sans-serif" font-size="15" font-weight="700">12 km/j</text>
+    <text x="687" y="489" fill="#14213D" font-family="Arial,sans-serif" font-size="17" font-weight="700">Per jam</text>
+    <text x="959" y="489" fill="#8A96A8" font-family="Arial,sans-serif" font-size="11">24 jam ke depan</text>
+    <rect x="687" y="501" width="72" height="108" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="705" y="521" fill="#778398" font-family="Arial,sans-serif" font-size="11">Sekarang</text>
+    <text x="711" y="554" fill="#E6A82E" font-family="Arial,sans-serif" font-size="21">☀</text>
+    <text x="704" y="578" fill="#14213D" font-family="Arial,sans-serif" font-size="13" font-weight="700">31°C</text>
+    <text x="706" y="596" fill="#6F88D7" font-family="Arial,sans-serif" font-size="9">☂ 10%</text>
+    <rect x="768" y="501" width="72" height="108" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="787" y="521" fill="#778398" font-family="Arial,sans-serif" font-size="11">14:00</text>
+    <text x="792" y="554" fill="#E6A82E" font-family="Arial,sans-serif" font-size="21">☁</text>
+    <text x="785" y="578" fill="#14213D" font-family="Arial,sans-serif" font-size="13" font-weight="700">30°C</text>
+    <text x="787" y="596" fill="#6F88D7" font-family="Arial,sans-serif" font-size="9">☂ 20%</text>
+    <rect x="849" y="501" width="72" height="108" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="868" y="521" fill="#778398" font-family="Arial,sans-serif" font-size="11">15:00</text>
+    <text x="873" y="554" fill="#E6A82E" font-family="Arial,sans-serif" font-size="21">☂</text>
+    <text x="866" y="578" fill="#14213D" font-family="Arial,sans-serif" font-size="13" font-weight="700">29°C</text>
+    <text x="868" y="596" fill="#6F88D7" font-family="Arial,sans-serif" font-size="9">☂ 45%</text>
+    <rect x="930" y="501" width="72" height="108" rx="16" fill="#FFFFFF" stroke="#E9EDF4"/>
+    <text x="949" y="521" fill="#778398" font-family="Arial,sans-serif" font-size="11">16:00</text>
+    <text x="954" y="554" fill="#E6A82E" font-family="Arial,sans-serif" font-size="21">☁</text>
+    <text x="947" y="578" fill="#14213D" font-family="Arial,sans-serif" font-size="13" font-weight="700">28°C</text>
+    <text x="949" y="596" fill="#6F88D7" font-family="Arial,sans-serif" font-size="9">☂ 35%</text>
+    <text x="687" y="649" fill="#14213D" font-family="Arial,sans-serif" font-size="17" font-weight="700">Prakiraan 7 hari</text>
+    <text x="687" y="675" fill="#778398" font-family="Arial,sans-serif" font-size="12">Hari ini       Cerah                         25°   31°</text>
+    <circle cx="874" cy="674" r="4" fill="#AAB5C5"/>
+  </g>
+</svg>
